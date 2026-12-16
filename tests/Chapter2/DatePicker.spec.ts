@@ -21,3 +21,4 @@ test("date Picker", async ({ page }) => {
   await iframe.locator('text="15"').click();
 
 });
+await page.getByRole('combobox', { name: 'Search' }).press('Enter');
